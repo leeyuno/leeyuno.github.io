@@ -27,6 +27,7 @@ assets/icons/<slug>.png   앱 아이콘 256px
 |---|---|---|---|
 | 먹싸자 | `/BabyLog/` | `/BabyLog/privacy/` | ⚠️ iOS·Android 앱 설정 화면이 이 경로를 엽니다. 폴더 이름을 바꾸지 마세요 |
 | 동네왕관 | `/dongne-crown/` | `/dongne-crown/privacy/` | 같은 내용을 앱 서버 `/privacy`도 보여 줍니다 |
+| AI 로또 분석 연구소 | `/lottolab/` | `/lottolab/privacy/` | 이용약관 `/lottolab/terms/`. 시행일은 `apps.yml`의 `effective_date`를 씀 |
 
 ## 새 앱 추가하기
 
@@ -44,6 +45,7 @@ assets/icons/<slug>.png   앱 아이콘 256px
 
 - 먹싸자: `leeyuno/BabyLog` `docs/privacy.md`, `docs/terms.md` (`{{ site.app_name }}` → 먹싸자)
 - 동네왕관: `leeyuno/dongne-crown` `server/src/legal/*.html` (`{{OPERATOR_NAME}}` 등 → `site.*`)
+- AI 로또 분석 연구소: `leeyuno/LottoLab` `docs/PRIVACY_POLICY.md` (방침), 이용약관은 이 저장소가 원본
 
 ## 로컬 미리보기 (선택)
 

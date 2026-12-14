@@ -30,3 +30,15 @@
   play_store:
   ads: false
   pages: [privacy, terms, location-terms]
+
+- slug: lottolab
+  name: AI 로또 분석 연구소
+  tagline: 과거 로또 6/45 당첨 기록을 통계로 살펴보는 독립 통계 앱
+  icon: /assets/icons/lottolab.png
+  status: coming
+  platforms: [Android]
+  app_store:
+  play_store:
+  ads: true
+  pages: [privacy, terms]
+  effective_date: 2026년 12월 14일
