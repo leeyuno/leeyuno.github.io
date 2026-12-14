@@ -7,7 +7,7 @@ title: 개인정보처리방침
 {%- assign app = site.data.apps | where: "slug", page.app | first -%}
 {%- assign effective = app.effective_date | default: site.effective_date -%}
 
-# AI 로또 분석 연구소 개인정보처리방침
+# 육감 - 로또 번호 생성기 개인정보처리방침
 
 {{ site.developer_name }}(이하 "개발자")는 「개인정보 보호법」 등 관련 법령에 따라 이용자의 개인정보를 보호하고, 관련 고충을 신속하게 처리하기 위해 다음과 같이 개인정보처리방침을 공개합니다.
 

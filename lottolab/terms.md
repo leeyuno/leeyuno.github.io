@@ -7,13 +7,13 @@ title: 이용약관
 {%- assign app = site.data.apps | where: "slug", page.app | first -%}
 {%- assign effective = app.effective_date | default: site.effective_date -%}
 
-# AI 로또 분석 연구소 이용약관
+# 육감 - 로또 번호 생성기 이용약관
 
 시행일: {{ effective }}
 
 ## 제1조 (목적)
 
-이 약관은 {{ site.developer_name }}(이하 "개발자")가 제공하는 모바일 앱 AI 로또 분석 연구소(이하 "앱")의 이용 조건과 절차, 개발자와 이용자의 권리 · 의무를 정합니다.
+이 약관은 {{ site.developer_name }}(이하 "개발자")가 제공하는 모바일 앱 육감 - 로또 번호 생성기(이하 "앱")의 이용 조건과 절차, 개발자와 이용자의 권리 · 의무를 정합니다.
 
 ## 제2조 (서비스 내용)
 

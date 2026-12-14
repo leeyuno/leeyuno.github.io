@@ -1,7 +1,7 @@
 ---
 layout: app
 app: lottolab
-title: AI 로또 분석 연구소
+title: 육감 - 로또 번호 생성기
 description: 과거 로또 6/45 당첨 기록을 통계로 정리해 보여주는 독립 통계 앱
 # 원본: leeyuno/LottoLab docs/PLAY_CLOSED_TEST.md (스토어 설명) — 원본을 고치면 이 파일도 함께 고칩니다.
 ---

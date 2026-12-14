@@ -32,7 +32,7 @@
   pages: [privacy, terms, location-terms]
 
 - slug: lottolab
-  name: AI 로또 분석 연구소
+  name: 육감 - 로또 번호 생성기
   tagline: 과거 로또 6/45 당첨 기록을 통계로 살펴보는 독립 통계 앱
   icon: /assets/icons/lottolab.png
   status: coming
