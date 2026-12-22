@@ -29,3 +29,5 @@ description: 아기 안고 한 손으로 쓰는 수유·기저귀·수면 기록
 - 밤에는 자동으로 어둡고 따뜻한 화면, 조금 더 큰 글씨로 바뀌어요
 
 <p class="muted">※ 수유량 추천과 성장곡선은 일반적인 공식과 WHO 자료를 바탕으로 한 참고 정보이며, 의학적 진단을 대신하지 않습니다. 아기의 건강은 소아청소년과 전문의와 상담하세요.</p>
+
+<p class="muted"><a href="en/privacy/">Privacy Policy (English)</a> · <a href="ja/privacy/">プライバシーポリシー（日本語）</a></p>

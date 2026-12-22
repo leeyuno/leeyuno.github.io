@@ -25,7 +25,7 @@ assets/icons/<slug>.png   앱 아이콘 256px
 
 | 앱 | 소개 / 지원 | 개인정보처리방침 | 비고 |
 |---|---|---|---|
-| 먹싸자 | `/BabyLog/` | `/BabyLog/privacy/` | ⚠️ iOS·Android 앱 설정 화면이 이 경로를 엽니다. 폴더 이름을 바꾸지 마세요 |
+| 먹싸자 | `/BabyLog/` | `/BabyLog/privacy/`, 영어 `/BabyLog/en/privacy/`, 일본어 `/BabyLog/ja/privacy/` | ⚠️ iOS·Android 앱 설정 화면이 이 경로를 엽니다(iOS는 앱 언어에 따라 en·ja). 폴더 이름을 바꾸지 마세요 |
 | 동네왕관 | `/dongne-crown/` | `/dongne-crown/privacy/` | 같은 내용을 앱 서버 `/privacy`도 보여 줍니다 |
 | 육감 - 로또 번호 생성기 | `/lottolab/` | `/lottolab/privacy/` | 이용약관 `/lottolab/terms/`. 시행일은 `apps.yml`의 `effective_date`를 씀 |
 
@@ -43,7 +43,7 @@ assets/icons/<slug>.png   앱 아이콘 256px
 
 방침·약관은 각 앱 저장소의 원본을 옮겨 왔습니다. 원본을 고치면 이 저장소도 함께 고칩니다(각 파일 머리말에 원본 위치가 있습니다).
 
-- 먹싸자: `leeyuno/BabyLog` `docs/privacy.md`, `docs/terms.md` (`{{ site.app_name }}` → 먹싸자)
+- 먹싸자: `leeyuno/BabyLog` `docs/privacy.md`, `docs/terms.md`, `docs/en/privacy.md`, `docs/ja/privacy.md` (`{{ site.app_name* }}` → 먹싸자 · BabyLog · ベビーログ, 영어·일본어 시행일은 파일 안에 직접 적음)
 - 동네왕관: `leeyuno/dongne-crown` `server/src/legal/*.html` (`{{OPERATOR_NAME}}` 등 → `site.*`)
 - 육감 - 로또 번호 생성기: `leeyuno/LottoLab` `docs/PRIVACY_POLICY.md` (방침), 이용약관은 이 저장소가 원본
 

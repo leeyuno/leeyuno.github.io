@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang }}">
+<html lang="{{ page.lang | default: site.lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -26,7 +26,7 @@
     {{ content }}
   </main>
   <footer class="site-footer">
-    <p>© {{ site.time | date: "%Y" }} {{ site.developer_name }} · 문의 <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+    <p>© {{ site.time | date: "%Y" }} {{ site.developer_name }} · {% case page.lang %}{% when "en" %}Contact{% when "ja" %}お問い合わせ{% else %}문의{% endcase %} <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
   </footer>
 </body>
 </html>
