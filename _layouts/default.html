@@ -10,7 +10,11 @@
   {%- endif -%}
   <title>{% if page.title %}{{ page.title }}{% if app %} · {{ app.name }}{% endif %} | {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: app.tagline | default: site.description }}">
-  {%- if app %}<link rel="icon" href="{{ app.icon | relative_url }}">{% endif %}
+  {%- if app %}
+  <link rel="icon" href="{{ app.icon | relative_url }}">
+  {%- else %}
+  <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}">
+  {%- endif %}
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 <body>
