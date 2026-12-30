@@ -13,7 +13,7 @@
   name: 먹싸자
   tagline: 아기 안고 한 손으로 쓰는 수유·기저귀·수면 기록
   icon: /assets/icons/BabyLog.png
-  status: coming
+  status: released
   platforms: [iOS, Android]
   app_store:
   play_store:
