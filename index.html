@@ -16,7 +16,7 @@ main_class: home
       <div>
         <strong>{{ app.name }}</strong>
         <span>{{ app.tagline }}</span>
-        {%- if app.status == "coming" %}<br><span class="pill">출시 준비 중</span>{% endif %}
+        {%- if app.status == "coming" %}<br><span class="pill">출시 준비 중</span>{% elsif app.status == "released" %}<br><span class="pill">출시 완료</span>{% endif %}
       </div>
     </a>
   </li>
